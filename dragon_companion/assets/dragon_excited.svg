@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240" role="img" aria-label="Wisp the baby sky-blue dragon celebrating excitedly">
+  <defs>
+    <radialGradient id="auraExcited" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#D4ECFF" stop-opacity="0.98"/>
+      <stop offset="65%" stop-color="#E5E9FF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#E5E9FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyExcited" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B5E0FF"/>
+      <stop offset="100%" stop-color="#58A4EB"/>
+    </linearGradient>
+    <linearGradient id="wingExcited" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F7FF"/>
+      <stop offset="100%" stop-color="#C2CEFA"/>
+    </linearGradient>
+    <linearGradient id="bellyExcited" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="130" cy="116" r="112" fill="url(#auraExcited)"/>
+
+  <!-- Celebration stars -->
+  <path d="M40 54 L45 42 L50 54 L62 59 L50 64 L45 76 L40 64 L28 59 Z" fill="#F2C864"/>
+  <path d="M214 48 L218 38 L222 48 L232 52 L222 56 L218 66 L214 56 L204 52 Z" fill="#6BB2EE"/>
+  <path d="M196 108 L199 101 L202 108 L209 111 L202 114 L199 121 L196 114 L189 111 Z" fill="#B6BAF4"/>
+  <circle cx="62" cy="108" r="4.5" fill="#F2C864"/>
+
+  <!-- Cloud below happy hover -->
+  <g fill="#FFFFFF" stroke="#CFDFEF" stroke-width="2">
+    <ellipse cx="130" cy="204" rx="70" ry="17"/>
+    <circle cx="88" cy="199" r="15"/>
+    <circle cx="172" cy="199" r="15"/>
+    <circle cx="130" cy="194" r="20"/>
+  </g>
+  <ellipse cx="130" cy="204" rx="66" ry="13" fill="#FFFFFF"/>
+
+  <!-- Tail up in joy -->
+  <path d="M164 156 C198 152, 218 130, 210 108 C206 98, 194 104, 197 114 C200 124, 186 138, 162 142 Z"
+        fill="url(#bodyExcited)" stroke="#183259" stroke-width="2.5"/>
+  <path d="M208 96 C217 95, 222 104, 215 111 C209 115, 201 109, 203 102 Z"
+        fill="url(#wingExcited)" stroke="#183259" stroke-width="2.2"/>
+
+  <!-- Spread flapping wings -->
+  <path d="M84 118 C42 82, 26 106, 44 134 C54 146, 74 144, 88 134 Z"
+        fill="url(#wingExcited)" stroke="#183259" stroke-width="2.5"/>
+  <path d="M176 118 C218 82, 234 106, 216 134 C206 146, 186 144, 172 134 Z"
+        fill="url(#wingExcited)" stroke="#183259" stroke-width="2.5"/>
+
+  <!-- Floating body -->
+  <ellipse cx="130" cy="140" rx="45" ry="41" fill="url(#bodyExcited)" stroke="#183259" stroke-width="2.8"/>
+  <ellipse cx="130" cy="146" rx="28" ry="29" fill="url(#bellyExcited)" stroke="#B7D2EE" stroke-width="1.5"/>
+
+  <!-- Cheering raised arms -->
+  <path d="M90 132 C72 118, 70 104, 82 100" fill="none" stroke="#183259" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="82" cy="100" r="7" fill="#9ACEF9" stroke="#183259" stroke-width="2.3"/>
+  <path d="M170 132 C188 118, 190 104, 178 100" fill="none" stroke="#183259" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="178" cy="100" r="7" fill="#9ACEF9" stroke="#183259" stroke-width="2.3"/>
+
+  <!-- Paws -->
+  <ellipse cx="106" cy="174" rx="12" ry="8.5" fill="#92C9F7" stroke="#183259" stroke-width="2.5"/>
+  <ellipse cx="154" cy="174" rx="12" ry="8.5" fill="#92C9F7" stroke="#183259" stroke-width="2.5"/>
+
+  <!-- Ears & horns -->
+  <path d="M84 72 C62 60, 62 84, 78 92 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.5"/>
+  <path d="M176 72 C198 60, 198 84, 182 92 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.5"/>
+  <path d="M101 56 C94 35, 108 32, 113 52 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.4"/>
+  <path d="M159 56 C166 35, 152 32, 147 52 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.4"/>
+  <path d="M124 48 L130 36 L136 48 Z" fill="#F2C864" stroke="#183259" stroke-width="2.2"/>
+
+  <!-- Head -->
+  <ellipse cx="130" cy="86" rx="48" ry="40" fill="url(#bodyExcited)" stroke="#183259" stroke-width="2.8"/>
+
+  <!-- Joyful arc eyes -->
+  <path d="M100 84 Q110 73 120 84" fill="none" stroke="#13294B" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M140 84 Q150 73 160 84" fill="none" stroke="#13294B" stroke-width="3.4" stroke-linecap="round"/>
+
+  <ellipse cx="96" cy="96" rx="9.5" ry="5.8" fill="#C7CBF7" opacity="0.85"/>
+  <ellipse cx="164" cy="96" rx="9.5" ry="5.8" fill="#C7CBF7" opacity="0.85"/>
+
+  <!-- Cheerful open grin -->
+  <path d="M119 98 Q130 113 141 98 Z" fill="#77B9F2" stroke="#183259" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

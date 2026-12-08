@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240" role="img" aria-label="Wisp the baby sky-blue dragon looking happy and curious">
+  <defs>
+    <radialGradient id="auraHappy" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#DFF1FF" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#E9ECFF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#E9ECFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyHappy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A8DAFF"/>
+      <stop offset="100%" stop-color="#60A8EA"/>
+    </linearGradient>
+    <linearGradient id="wingHappy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF5FF"/>
+      <stop offset="100%" stop-color="#C8D3F8"/>
+    </linearGradient>
+    <linearGradient id="bellyHappy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="130" cy="120" r="110" fill="url(#auraHappy)"/>
+
+  <!-- Decorative silver-blue & star sparkles -->
+  <path d="M44 64 L48 54 L52 64 L62 68 L52 72 L48 82 L44 72 L34 68 Z" fill="#F2C864" opacity="0.92"/>
+  <path d="M214 58 L217 50 L220 58 L228 61 L220 64 L217 72 L214 64 L206 61 Z" fill="#89C4F4" opacity="0.95"/>
+  <circle cx="204" cy="94" r="4" fill="#B5B9F0" opacity="0.85"/>
+  <circle cx="56" cy="112" r="3.5" fill="#77B9F2" opacity="0.85"/>
+
+  <!-- Ice-white cloud base -->
+  <g fill="#FFFFFF" stroke="#CFDFEF" stroke-width="2">
+    <ellipse cx="130" cy="198" rx="72" ry="20"/>
+    <circle cx="84" cy="192" r="18"/>
+    <circle cx="176" cy="192" r="18"/>
+    <circle cx="130" cy="186" r="24"/>
+  </g>
+  <ellipse cx="130" cy="198" rx="68" ry="15" fill="#FFFFFF"/>
+
+  <!-- Cute curved sky-blue tail -->
+  <path d="M164 166 C198 168, 214 148, 206 126 C202 115, 190 120, 193 131 C196 141, 184 152, 162 152 Z"
+        fill="url(#bodyHappy)" stroke="#183259" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M204 114 C213 113, 218 122, 211 129 C205 133, 197 127, 199 120 Z"
+        fill="url(#wingHappy)" stroke="#183259" stroke-width="2.2"/>
+
+  <!-- Baby wings -->
+  <path d="M84 128 C52 104, 40 124, 52 146 C58 156, 74 154, 86 146 Z"
+        fill="url(#wingHappy)" stroke="#183259" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M176 128 C208 104, 220 124, 208 146 C202 156, 186 154, 174 146 Z"
+        fill="url(#wingHappy)" stroke="#183259" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Baby dragon body & ice-silver belly -->
+  <ellipse cx="130" cy="150" rx="46" ry="42" fill="url(#bodyHappy)" stroke="#183259" stroke-width="2.8"/>
+  <ellipse cx="130" cy="156" rx="29" ry="30" fill="url(#bellyHappy)" stroke="#B7D2EE" stroke-width="1.5"/>
+  <path d="M111 146 Q130 151 149 146" fill="none" stroke="#B7D2EE" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M108 160 Q130 165 152 160" fill="none" stroke="#B7D2EE" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Paws & tiny arms -->
+  <ellipse cx="102" cy="183" rx="13" ry="9" fill="#92C9F7" stroke="#183259" stroke-width="2.5"/>
+  <ellipse cx="158" cy="183" rx="13" ry="9" fill="#92C9F7" stroke="#183259" stroke-width="2.5"/>
+  <path d="M96 145 C82 151, 84 166, 98 166" fill="#9ACEF9" stroke="#183259" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M164 145 C178 151, 176 166, 162 166" fill="#9ACEF9" stroke="#183259" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Ears & silver-lavender horns -->
+  <path d="M84 82 C62 72, 62 94, 78 102 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M176 82 C198 72, 198 94, 182 102 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M101 66 C94 45, 108 42, 113 62 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M159 66 C166 45, 152 42, 147 62 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M124 58 L130 46 L136 58 Z" fill="#F2C864" stroke="#183259" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Head -->
+  <ellipse cx="130" cy="96" rx="48" ry="40" fill="url(#bodyHappy)" stroke="#183259" stroke-width="2.8"/>
+
+  <!-- Soft lavender-blue cheeks -->
+  <ellipse cx="98" cy="107" rx="9" ry="5.5" fill="#C7CBF7" opacity="0.78"/>
+  <ellipse cx="162" cy="107" rx="9" ry="5.5" fill="#C7CBF7" opacity="0.78"/>
+
+  <!-- Deep navy starry eyes -->
+  <circle cx="110" cy="92" r="9.5" fill="#13294B"/>
+  <circle cx="107" cy="89" r="3.4" fill="#FFFFFF"/>
+  <circle cx="113" cy="95" r="1.6" fill="#FFFFFF"/>
+
+  <circle cx="150" cy="92" r="9.5" fill="#13294B"/>
+  <circle cx="147" cy="89" r="3.4" fill="#FFFFFF"/>
+  <circle cx="153" cy="95" r="1.6" fill="#FFFFFF"/>
+
+  <!-- Gentle snout & smile -->
+  <circle cx="124" cy="102" r="1.5" fill="#183259"/>
+  <circle cx="136" cy="102" r="1.5" fill="#183259"/>
+  <path d="M120 111 Q130 120 140 111" fill="none" stroke="#183259" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

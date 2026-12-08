@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240" role="img" aria-label="Wisp the baby sky-blue dragon resting peacefully on a cloud">
+  <defs>
+    <radialGradient id="auraSleep" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E3F1FF" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#EBEEFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#EBEEFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodySleep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A8DAFF"/>
+      <stop offset="100%" stop-color="#60A8EA"/>
+    </linearGradient>
+    <linearGradient id="wingSleep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF5FF"/>
+      <stop offset="100%" stop-color="#C8D3F8"/>
+    </linearGradient>
+    <linearGradient id="bellySleep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="130" cy="122" r="108" fill="url(#auraSleep)"/>
+
+  <!-- Crescent moon & sleepy Zzz -->
+  <path d="M48 48 A16 16 0 1 0 68 68 A12 12 0 1 1 48 48 Z" fill="#F2C864" opacity="0.92"/>
+  <text x="190" y="72" font-family="sans-serif" font-size="18" font-weight="700" fill="#5D7CB0" opacity="0.85">z</text>
+  <text x="206" y="56" font-family="sans-serif" font-size="22" font-weight="700" fill="#5D7CB0" opacity="0.72">z</text>
+
+  <!-- Fluffy cloud pillow -->
+  <g fill="#FFFFFF" stroke="#CFDFEF" stroke-width="2">
+    <ellipse cx="130" cy="196" rx="78" ry="22"/>
+    <circle cx="78" cy="188" r="20"/>
+    <circle cx="182" cy="188" r="20"/>
+    <circle cx="130" cy="182" r="26"/>
+  </g>
+  <ellipse cx="130" cy="196" rx="74" ry="17" fill="#FFFFFF"/>
+
+  <!-- Tucked tail -->
+  <path d="M166 172 C194 176, 206 162, 198 148 C194 140, 184 144, 186 153 C188 160, 178 164, 162 162 Z"
+        fill="url(#bodySleep)" stroke="#183259" stroke-width="2.5"/>
+
+  <!-- Tucked wings -->
+  <path d="M84 138 C60 132, 54 150, 68 162 C76 168, 86 164, 88 154 Z"
+        fill="url(#wingSleep)" stroke="#183259" stroke-width="2.4"/>
+  <path d="M176 138 C200 132, 206 150, 192 162 C184 168, 174 164, 172 154 Z"
+        fill="url(#wingSleep)" stroke="#183259" stroke-width="2.4"/>
+
+  <!-- Cozy curled body -->
+  <ellipse cx="130" cy="158" rx="48" ry="36" fill="url(#bodySleep)" stroke="#183259" stroke-width="2.8"/>
+  <ellipse cx="130" cy="164" rx="30" ry="24" fill="url(#bellySleep)" stroke="#B7D2EE" stroke-width="1.5"/>
+
+  <!-- Ears & horns -->
+  <path d="M84 94 C64 88, 66 108, 80 112 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.5"/>
+  <path d="M176 94 C196 88, 194 108, 180 112 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.5"/>
+  <path d="M102 78 C96 58, 110 56, 114 74 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.4"/>
+  <path d="M158 78 C164 58, 150 56, 146 74 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.4"/>
+
+  <!-- Sleepy head -->
+  <ellipse cx="130" cy="108" rx="48" ry="39" fill="url(#bodySleep)" stroke="#183259" stroke-width="2.8"/>
+
+  <!-- Closed peaceful eyes -->
+  <path d="M100 107 Q110 115 120 107" fill="none" stroke="#13294B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M140 107 Q150 115 160 107" fill="none" stroke="#13294B" stroke-width="3" stroke-linecap="round"/>
+
+  <ellipse cx="97" cy="118" rx="9" ry="5.5" fill="#C7CBF7" opacity="0.72"/>
+  <ellipse cx="163" cy="118" rx="9" ry="5.5" fill="#C7CBF7" opacity="0.72"/>
+
+  <!-- Tiny calm smile -->
+  <path d="M124 123 Q130 128 136 123" fill="none" stroke="#183259" stroke-width="2.3" stroke-linecap="round"/>
+
+  <!-- Resting paws -->
+  <ellipse cx="104" cy="184" rx="13" ry="8.5" fill="#92C9F7" stroke="#183259" stroke-width="2.5"/>
+  <ellipse cx="156" cy="184" rx="13" ry="8.5" fill="#92C9F7" stroke="#183259" stroke-width="2.5"/>
+</svg>

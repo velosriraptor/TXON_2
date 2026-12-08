@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Wisp baby sky-blue dragon avatar">
+  <defs>
+    <linearGradient id="bgAv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6F3FF"/>
+      <stop offset="100%" stop-color="#EAEDFF"/>
+    </linearGradient>
+    <linearGradient id="headAv" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A8DAFF"/>
+      <stop offset="100%" stop-color="#60A8EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="30" fill="url(#bgAv)"/>
+  <path d="M24 54 C10 46, 12 66, 26 70 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.4"/>
+  <path d="M96 54 C110 46, 108 66, 94 70 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.4"/>
+  <path d="M38 38 C32 20, 44 18, 48 34 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.2"/>
+  <path d="M82 38 C88 20, 76 18, 72 34 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.2"/>
+  <path d="M55 31 L60 21 L65 31 Z" fill="#F2C864" stroke="#183259" stroke-width="2"/>
+  <ellipse cx="60" cy="64" rx="37" ry="32" fill="url(#headAv)" stroke="#183259" stroke-width="2.6"/>
+  <ellipse cx="36" cy="72" rx="7" ry="4.2" fill="#C7CBF7" opacity="0.78"/>
+  <ellipse cx="84" cy="72" rx="7" ry="4.2" fill="#C7CBF7" opacity="0.78"/>
+  <circle cx="45" cy="61" r="7.2" fill="#13294B"/>
+  <circle cx="42.5" cy="58.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="75" cy="61" r="7.2" fill="#13294B"/>
+  <circle cx="72.5" cy="58.5" r="2.6" fill="#FFFFFF"/>
+  <path d="M52 75 Q60 82 68 75" fill="none" stroke="#183259" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

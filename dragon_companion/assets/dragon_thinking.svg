@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240" role="img" aria-label="Wisp the baby sky-blue dragon deep in thought with a study scroll">
+  <defs>
+    <radialGradient id="auraThink" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#DCEEFF" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#EAEDFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#EAEDFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyThink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A8DAFF"/>
+      <stop offset="100%" stop-color="#60A8EA"/>
+    </linearGradient>
+    <linearGradient id="wingThink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF5FF"/>
+      <stop offset="100%" stop-color="#C8D3F8"/>
+    </linearGradient>
+    <linearGradient id="bellyThink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="130" cy="120" r="110" fill="url(#auraThink)"/>
+
+  <!-- Thought bubbles & stars -->
+  <circle cx="196" cy="54" r="6" fill="#FFFFFF" stroke="#A3BEE6" stroke-width="2"/>
+  <circle cx="212" cy="40" r="9" fill="#FFFFFF" stroke="#A3BEE6" stroke-width="2"/>
+  <path d="M210 38 L212 34 L214 38 L218 40 L214 42 L212 46 L210 42 L206 40 Z" fill="#F2C864"/>
+  <path d="M44 74 L47 67 L50 74 L57 77 L50 80 L47 87 L44 80 L37 77 Z" fill="#6BB2EE"/>
+
+  <!-- Cloud base -->
+  <g fill="#FFFFFF" stroke="#CFDFEF" stroke-width="2">
+    <ellipse cx="130" cy="198" rx="72" ry="20"/>
+    <circle cx="84" cy="192" r="18"/>
+    <circle cx="176" cy="192" r="18"/>
+    <circle cx="130" cy="186" r="24"/>
+  </g>
+  <ellipse cx="130" cy="198" rx="68" ry="15" fill="#FFFFFF"/>
+
+  <!-- Tail -->
+  <path d="M164 166 C198 168, 214 148, 206 126 C202 115, 190 120, 193 131 C196 141, 184 152, 162 152 Z"
+        fill="url(#bodyThink)" stroke="#183259" stroke-width="2.5"/>
+  <path d="M204 114 C213 113, 218 122, 211 129 C205 133, 197 127, 199 120 Z"
+        fill="url(#wingThink)" stroke="#183259" stroke-width="2.2"/>
+
+  <!-- Wings -->
+  <path d="M84 128 C54 110, 44 130, 56 148 C62 156, 76 154, 86 146 Z"
+        fill="url(#wingThink)" stroke="#183259" stroke-width="2.5"/>
+  <path d="M176 128 C206 110, 216 130, 204 148 C198 156, 184 154, 174 146 Z"
+        fill="url(#wingThink)" stroke="#183259" stroke-width="2.5"/>
+
+  <!-- Body & belly -->
+  <ellipse cx="130" cy="150" rx="46" ry="42" fill="url(#bodyThink)" stroke="#183259" stroke-width="2.8"/>
+  <ellipse cx="130" cy="156" rx="29" ry="30" fill="url(#bellyThink)" stroke="#B7D2EE" stroke-width="1.5"/>
+
+  <!-- Silver-blue study scroll in paw -->
+  <g transform="translate(64, 146) rotate(-14)">
+    <rect x="0" y="0" width="32" height="24" rx="5" fill="#F6FAFF" stroke="#6E8DB8" stroke-width="2"/>
+    <circle cx="2" cy="12" r="4" fill="#C9DCF2" stroke="#6E8DB8" stroke-width="1.8"/>
+    <circle cx="30" cy="12" r="4" fill="#C9DCF2" stroke="#6E8DB8" stroke-width="1.8"/>
+    <line x1="9" y1="8" x2="23" y2="8" stroke="#6E8DB8" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="9" y1="14" x2="21" y2="14" stroke="#6E8DB8" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Paws -->
+  <ellipse cx="102" cy="183" rx="13" ry="9" fill="#92C9F7" stroke="#183259" stroke-width="2.5"/>
+  <ellipse cx="158" cy="183" rx="13" ry="9" fill="#92C9F7" stroke="#183259" stroke-width="2.5"/>
+
+  <!-- Ears & horns -->
+  <path d="M84 82 C62 72, 62 94, 78 102 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.5"/>
+  <path d="M176 82 C198 72, 198 94, 182 102 Z" fill="#D9DDF8" stroke="#183259" stroke-width="2.5"/>
+  <path d="M101 66 C94 45, 108 42, 113 62 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.4"/>
+  <path d="M159 66 C166 45, 152 42, 147 62 Z" fill="#E3ECF7" stroke="#183259" stroke-width="2.4"/>
+  <path d="M124 58 L130 46 L136 58 Z" fill="#F2C864" stroke="#183259" stroke-width="2.2"/>
+
+  <!-- Head -->
+  <ellipse cx="130" cy="96" rx="48" ry="40" fill="url(#bodyThink)" stroke="#183259" stroke-width="2.8"/>
+
+  <!-- Thoughtful brows & eyes looking upward -->
+  <path d="M101 79 Q110 74 119 79" fill="none" stroke="#183259" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M142 81 Q150 78 159 81" fill="none" stroke="#183259" stroke-width="2.3" stroke-linecap="round"/>
+
+  <circle cx="111" cy="91" r="9" fill="#13294B"/>
+  <circle cx="114" cy="87" r="3.2" fill="#FFFFFF"/>
+  <circle cx="149" cy="91" r="9" fill="#13294B"/>
+  <circle cx="152" cy="87" r="3.2" fill="#FFFFFF"/>
+
+  <ellipse cx="97" cy="107" rx="8.5" ry="5" fill="#C7CBF7" opacity="0.72"/>
+  <ellipse cx="163" cy="107" rx="8.5" ry="5" fill="#C7CBF7" opacity="0.72"/>
+
+  <!-- Thinking mouth & claw on chin -->
+  <path d="M124 112 Q130 109 137 112" fill="none" stroke="#183259" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M162 146 C174 134, 168 118, 148 116" fill="none" stroke="#183259" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="146" cy="116" rx="8" ry="6" fill="#9ACEF9" stroke="#183259" stroke-width="2.3"/>
+</svg>
