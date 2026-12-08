@@ -1,0 +1,21 @@
+# Environment variables & secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Testing & IDE artifacts
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
